@@ -8,7 +8,7 @@ const sortedHistory = RAYCAST_COMMANDS.sort((a, b) => b.number - a.number)
   <div grid="~ cols-[auto_1fr] gap-x-2 gap-y-1">
     <template v-for="{ name, number } in sortedHistory" :key="name">
       <div text-xs color-gray-500 dark:color-truegray-400 text-align-end>{{ name }}</div>
-      <div p-r-100px>
+      <div p-r-4ch>
         <div
           relative
           h-full
