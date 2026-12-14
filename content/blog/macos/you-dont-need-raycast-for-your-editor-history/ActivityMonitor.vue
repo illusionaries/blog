@@ -114,7 +114,7 @@ import { ChevronDownIcon, XCircleIcon as XCircleIconSolid } from '@heroicons/vue
           </thead>
           <tbody>
             <tr>
-              <td colspan="6" relative px-0 py-0 h-0.5 bg-transparent>
+              <td colspan="6" relative class="px-0! py-0! h-0.5! bg-transparent!">
                 <!-- the divider -->
                 <div absolute left--3 h-0.5 right--3 class="bg-black/10 dark:bg-white/10"></div>
               </td>
@@ -170,28 +170,28 @@ import { ChevronDownIcon, XCircleIcon as XCircleIconSolid } from '@heroicons/vue
 
 th,
 td {
-  padding: 0.5em 1em;
-  background-color: transparent;
-  border: unset;
-  font-weight: normal;
+  padding: 0.5em 1em !important;
+  background-color: transparent !important;
+  border: unset !important;
+  font-weight: normal !important;
 }
 
 tr {
-  border: unset;
+  border: unset !important;
 }
 
 tr:nth-child(odd) td {
-  --at-apply: 'bg-black/3 dark:bg-white/3';
+  --at-apply: 'bg-black/3! dark:bg-white/3!';
 }
 
 tr td:first-child {
-  border-top-left-radius: 8px;
-  border-bottom-left-radius: 8px;
+  border-top-left-radius: 8px !important;
+  border-bottom-left-radius: 8px !important;
 }
 
 tr td:last-child {
-  border-top-right-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-top-right-radius: 8px !important;
+  border-bottom-right-radius: 8px !important;
 }
 
 th {
